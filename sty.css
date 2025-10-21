@@ -1,0 +1,72 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    background-color: rgb(221, 230, 237);
+}
+
+.containre {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    animation-name: box;
+    animation-duration: 3s;
+
+
+}
+h1{
+    text-align: center;
+    /* border-bottom: 3px solid red; */
+}
+.containre div {
+    padding: 15px;
+    background-color: white;
+    margin: 20px 15px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 5px rgba(15, 14, 14, 0.461);
+
+}
+
+.containre div img{
+    height: 135px;
+    border-radius: 10px;
+    transition: all 1s;
+
+
+}
+.containre div img:hover{
+    scale: 0.9;
+
+}
+
+ @keyframes box{
+    0%{
+        transform: translate(600px , 0);
+    }
+
+       100%{
+        transform: translate(0 , 0);
+    }
+
+ }   
+
+
+.containre div button{
+    background-color: black;
+    color: white;
+    border-radius: 15px;
+    padding: 7px;
+    margin-top: 10px;
+    transition:  all 1s ;
+}
+.containre div button:hover{
+    background: transparent;
+    color: black;
+
+    
+    
+}
+
+
+
